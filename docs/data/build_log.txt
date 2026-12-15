@@ -1,26 +1,26 @@
-09:29:39 legislators: 12771 people
-09:29:39 === Congress 119 ===
-09:29:45 listing failed 119 hr Expecting value: line 1 column 1 (char 0)
-09:29:45 download https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119-hr.zip
-09:30:07 listing failed 119 s Expecting value: line 1 column 1 (char 0)
-09:30:07 download https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip
-09:30:17 listing failed 119 hjres Expecting value: line 1 column 1 (char 0)
-09:30:17 download https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119-hjres.zip
-09:30:17 listing failed 119 sjres Expecting value: line 1 column 1 (char 0)
-09:30:17 download https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119-sjres.zip
-09:30:18 listing failed 119 hconres Expecting value: line 1 column 1 (char 0)
-09:30:18 download https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hconres/BILLSTATUS-119-hconres.zip
-09:30:19 listing failed 119 sconres Expecting value: line 1 column 1 (char 0)
-09:30:19 download https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sconres/BILLSTATUS-119-sconres.zip
-09:30:19 listing failed 119 hres Expecting value: line 1 column 1 (char 0)
-09:30:19 download https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119-hres.zip
-09:30:23 listing failed 119 sres Expecting value: line 1 column 1 (char 0)
-09:30:23 download https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sres/BILLSTATUS-119-sres.zip
-09:30:24 bills 119: 20648
-09:30:25 bills loaded: 20648
-09:30:34 women's policy bills: 948 (core 713)
-09:30:35 voteview H119: 715 roll calls, 453 members
-09:30:35 H119: 37 women's policy votes, roster 452
-09:30:36 voteview S119: 965 roll calls, 105 members
-09:30:36 S119: 14 women's policy votes, roster 105
-09:30:36 done [{'c': 119, 'bills': 948, 'votes': {'H': 37, 'S': 14}, 'members': {'H': 452, 'S': 105}, 'generated': '2026-12-14T09:30:36Z'}]
+15:24:05 legislators: 12771 people
+15:24:05 === Congress 119 ===
+15:24:12 listing failed 119 hr Expecting value: line 1 column 1 (char 0)
+15:24:12 download https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119-hr.zip
+15:25:02 listing failed 119 s Expecting value: line 1 column 1 (char 0)
+15:25:02 download https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119-s.zip
+15:25:22 listing failed 119 hjres Expecting value: line 1 column 1 (char 0)
+15:25:22 download https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119-hjres.zip
+15:25:23 listing failed 119 sjres Expecting value: line 1 column 1 (char 0)
+15:25:23 download https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119-sjres.zip
+15:25:24 listing failed 119 hconres Expecting value: line 1 column 1 (char 0)
+15:25:24 download https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hconres/BILLSTATUS-119-hconres.zip
+15:25:25 listing failed 119 sconres Expecting value: line 1 column 1 (char 0)
+15:25:25 download https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sconres/BILLSTATUS-119-sconres.zip
+15:25:27 listing failed 119 hres Expecting value: line 1 column 1 (char 0)
+15:25:27 download https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119-hres.zip
+15:25:34 listing failed 119 sres Expecting value: line 1 column 1 (char 0)
+15:25:34 download https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sres/BILLSTATUS-119-sres.zip
+15:25:37 bills 119: 20648
+15:25:37 bills loaded: 20648
+15:25:47 women's policy bills: 948 (core 713)
+15:25:48 voteview H119: 717 roll calls, 453 members
+15:25:48 H119: 37 women's policy votes, roster 452
+15:25:49 voteview S119: 966 roll calls, 105 members
+15:25:49 S119: 14 women's policy votes, roster 105
+15:25:49 done [{'c': 119, 'bills': 948, 'votes': {'H': 37, 'S': 14}, 'members': {'H': 452, 'S': 105}, 'generated': '2026-12-15T15:25:49Z'}]
