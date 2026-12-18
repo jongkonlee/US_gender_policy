@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T01:47:11Z",
+ "generated": "2026-12-18T00:31:42Z",
  "current": 119,
  "congresses": [
   {
@@ -108,16 +108,16 @@
   },
   {
    "c": 119,
-   "bills": 950,
+   "bills": 954,
    "votes": {
-    "H": 37,
+    "H": 38,
     "S": 14
    },
    "members": {
     "H": 452,
     "S": 106
    },
-   "generated": "2026-12-17T01:47:10Z"
+   "generated": "2026-12-18T00:31:42Z"
   }
  ],
  "topics": [
